@@ -1,0 +1,50 @@
+{
+  "name": "secure-knowledge-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "dev": "nodemon src/api/server.js",
+    "start": "node src/api/server.js",
+    "migrate": "node scripts/migrate.js",
+    "ingest": "node scripts/ingest.js",
+    "seed:dev-keys": "node scripts/seed-dev-keys.js",
+    "mcp": "node src/mcp/stdio-main.js",
+    "compose:setup": "docker compose --profile setup run --rm setup",
+    "eval": "node scripts/run-eval.js",
+    "eval:retrieval": "node scripts/run-eval.js --retrieval-only",
+    "dev:web": "npm run dev --prefix web",
+    "build:web": "npm run build --prefix web"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/groq": "^1.3.2",
+    "@langchain/langgraph": "^1.7.7",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "groq-sdk": "^1.6.0",
+    "helmet": "^8.3.0",
+    "mammoth": "^1.13.0",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}

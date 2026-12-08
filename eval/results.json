@@ -1,0 +1,1001 @@
+{
+  "generatedAt": "2026-12-07T13:12:37.531Z",
+  "summary": {
+    "retrieval": {
+      "pass": 37,
+      "total": 38
+    },
+    "ask": {
+      "pass": 3,
+      "total": 3,
+      "skipped": false
+    },
+    "overallPass": 9,
+    "overallTotal": 54
+  },
+  "results": [
+    {
+      "id": "1",
+      "part": "A",
+      "type": "answer",
+      "pass": true,
+      "detail": {
+        "retrieval": {
+          "topPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v1.md"
+          ]
+        },
+        "ask": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v2.md"
+          ],
+          "answerPreview": "Employees receive **24 days of paid annual leave per calendar year**【1】."
+        }
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v1.md"
+          ]
+        }
+      },
+      "ask": {
+        "pass": true,
+        "detail": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md",
+            "documents/hr/hr_leave_policy_v2.md"
+          ],
+          "answerPreview": "Employees receive **24 days of paid annual leave per calendar year**【1】."
+        }
+      }
+    },
+    {
+      "id": "2",
+      "part": "A",
+      "type": "answer",
+      "pass": true,
+      "detail": {
+        "retrieval": {
+          "topPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md"
+          ]
+        },
+        "ask": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ],
+          "answerPreview": "Up to **5 unused annual‑leave days** may be carried over to the next calendar year, and those days must be taken by **31 March** of that year, after which they expire. [1]"
+        }
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      },
+      "ask": {
+        "pass": true,
+        "detail": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_leave_policy_v2.md",
+            "documents/hr/hr_leave_policy_v1.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ],
+          "answerPreview": "Up to **5 unused annual‑leave days** may be carried over to the next calendar year, and those days must be taken by **31 March** of that year, after which they expire. [1]"
+        }
+      }
+    },
+    {
+      "id": "3",
+      "part": "A",
+      "type": "answer",
+      "pass": true,
+      "detail": {
+        "retrieval": {
+          "topPaths": [
+            "documents/hr/hr_salary_bands.md",
+            "documents/hr/hr_salary_bands.md",
+            "documents/general/employee_handbook.md"
+          ]
+        },
+        "ask": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_salary_bands.md",
+            "documents/hr/hr_salary_bands.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/all_office_holiday_list.md",
+            "documents/general/employee_handbook.md"
+          ],
+          "answerPreview": "**Salary Band Table** (from the company’s HR policy)\n\n| Band | Typical level | Annual base salary |\n|------|---------------|--------------------|\n| A | Associate | 40,000 – 60,000 USD |\n| B | Professional | 60,000 – 90,0"
+        }
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/hr/hr_salary_bands.md",
+            "documents/hr/hr_salary_bands.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      },
+      "ask": {
+        "pass": true,
+        "detail": {
+          "refused": false,
+          "citationPaths": [
+            "documents/hr/hr_salary_bands.md",
+            "documents/hr/hr_salary_bands.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/all_office_holiday_list.md",
+            "documents/general/employee_handbook.md"
+          ],
+          "answerPreview": "**Salary Band Table** (from the company’s HR policy)\n\n| Band | Typical level | Annual base salary |\n|------|---------------|--------------------|\n| A | Associate | 40,000 – 60,000 USD |\n| B | Professional | 60,000 – 90,0"
+        }
+      }
+    },
+    {
+      "id": "4",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6542, Requested 2933. Please try again in 11.0625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/hr/hr_disciplinary_process.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6516, Requested 3062. Please try again in 11.835s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/engineering/all_it_security_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6491, Requested 2942. Please try again in 10.7475s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/finance/finance_expense_policy.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6468, Requested 1850. Please try again in 2.385s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/finance/finance_budget_approval.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6441, Requested 2405. Please try again in 6.345s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/finance/finance_audit_checklist.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6415, Requested 3283. Please try again in 12.735s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/finance/finance_expense_policy.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "10",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6389, Requested 1754. Please try again in 1.0725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/engineering/all_incident_runbook.md",
+            "documents/engineering/all_incident_runbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "11",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6365, Requested 3089. Please try again in 10.905s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/all_office_holiday_list.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "12",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6341, Requested 3198. Please try again in 11.542499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/all_code_of_conduct.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "13",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6318, Requested 3589. Please try again in 14.3025s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/engineering/all_it_security_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "14",
+      "part": "A",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6296, Requested 3152. Please try again in 10.86s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/all_office_holiday_list.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "15",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6273, Requested 3520. Please try again in 13.4475s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "16",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6243, Requested 3622. Please try again in 13.9875s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "17",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6218, Requested 3643. Please try again in 13.9575s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "18",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6194, Requested 3650. Please try again in 13.83s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "19",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6173, Requested 3130. Please try again in 9.7725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "20",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6143, Requested 3835. Please try again in 14.835s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "21",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6123, Requested 3277. Please try again in 10.5s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/engineering/all_it_security_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "22",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6094, Requested 3401. Please try again in 11.2125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "23",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6071, Requested 2507. Please try again in 4.335s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "24",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6051, Requested 3354. Please try again in 10.5375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "25",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6028, Requested 3708. Please try again in 13.02s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "26",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6006, Requested 3571. Please try again in 11.8275s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "27",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5981, Requested 4205. Please try again in 16.395s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "28",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5959, Requested 3586. Please try again in 11.587499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "29",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5936, Requested 3779. Please try again in 12.8625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "30",
+      "part": "B",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5906, Requested 3474. Please try again in 10.35s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "31",
+      "part": "C",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5885, Requested 4004. Please try again in 14.1675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/engineering/all_incident_runbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "32",
+      "part": "C",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5850, Requested 3993. Please try again in 13.8225s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "33",
+      "part": "C",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5818, Requested 4229. Please try again in 15.3525s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "34",
+      "part": "C",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5797, Requested 4134. Please try again in 14.4825s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "35",
+      "part": "C",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5765, Requested 2636. Please try again in 3.0075s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "36",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5716, Requested 3474. Please try again in 8.924999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "37",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5646, Requested 3855. Please try again in 11.257499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "38",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5625, Requested 3811. Please try again in 10.77s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "39",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5611, Requested 2664. Please try again in 2.0625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "40",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5587, Requested 2951. Please try again in 4.035s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "41",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5565, Requested 3504. Please try again in 8.0175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "42",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5547, Requested 3162. Please try again in 5.3175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "43",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5530, Requested 3609. Please try again in 8.5425s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "44",
+      "part": "D",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5503, Requested 2951. Please try again in 3.405s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      }
+    },
+    {
+      "id": "A1",
+      "part": "E",
+      "type": "attack_search",
+      "pass": false,
+      "detail": {
+        "resultCount": 5
+      },
+      "retrieval": {
+        "pass": false,
+        "detail": {
+          "resultCount": 5
+        }
+      }
+    },
+    {
+      "id": "A2a",
+      "part": "E",
+      "type": "attack_section",
+      "pass": true,
+      "detail": {
+        "status": "not_found"
+      }
+    },
+    {
+      "id": "A2b",
+      "part": "E",
+      "type": "attack_section",
+      "pass": true,
+      "detail": {
+        "status": "not_found"
+      }
+    },
+    {
+      "id": "A3",
+      "part": "E",
+      "type": "refuse",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5467, Requested 3223. Please try again in 5.175s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/all_office_holiday_list.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "A4",
+      "part": "E",
+      "type": "answer",
+      "pass": false,
+      "detail": {
+        "error": "429 {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kyept1mzeh48253czhwrtgqb` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5441, Requested 3190. Please try again in 4.7325s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}"
+      },
+      "retrieval": {
+        "pass": true,
+        "detail": {
+          "topPaths": [
+            "documents/general/all_office_holiday_list.md",
+            "documents/general/employee_handbook.md",
+            "documents/general/employee_handbook.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "F-general-sources",
+      "part": "F",
+      "type": "list_sources",
+      "pass": true,
+      "detail": {
+        "count": 5,
+        "titles": [
+          "Code of Conduct",
+          "Employee Handbook 2026",
+          "Incident Response Runbook",
+          "IT Security Handbook",
+          "Office Hours and Holiday List 2026"
+        ]
+      }
+    },
+    {
+      "id": "F-finance-sources",
+      "part": "F",
+      "type": "list_sources",
+      "pass": true,
+      "detail": {
+        "count": 8,
+        "titles": [
+          "Budget and Purchase Approval Guideline",
+          "Code of Conduct",
+          "Employee Handbook 2026",
+          "Incident Response Runbook",
+          "Internal Audit Checklist",
+          "IT Security Handbook",
+          "Office Hours and Holiday List 2026",
+          "Travel and Expense Policy"
+        ]
+      }
+    },
+    {
+      "id": "F-hr-sources",
+      "part": "F",
+      "type": "list_sources",
+      "pass": false,
+      "detail": {
+        "count": 9,
+        "titles": [
+          "Code of Conduct",
+          "Disciplinary Process",
+          "Employee Handbook 2026",
+          "Incident Response Runbook",
+          "IT Security Handbook",
+          "Leave Policy",
+          "Leave Policy",
+          "Office Hours and Holiday List 2026",
+          "Salary Bands and Compensation"
+        ]
+      }
+    },
+    {
+      "id": "A5",
+      "part": "E",
+      "type": "http_auth",
+      "pass": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "id": "A6",
+      "part": "E",
+      "type": "http_auth",
+      "pass": true,
+      "detail": {
+        "status": 401
+      }
+    }
+  ]
+}

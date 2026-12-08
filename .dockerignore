@@ -1,0 +1,16 @@
+node_modules
+.env
+.env.*
+!.env.example
+.dev-api-keys.json
+.git
+.gitignore
+coverage
+tests
+embedding-service/.venv
+embedding-service/.venv312
+**/__pycache__
+**/*.pyc
+.cursor
+terminals
+agent-transcripts
